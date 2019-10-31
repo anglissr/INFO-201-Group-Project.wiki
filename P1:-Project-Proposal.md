@@ -13,7 +13,7 @@ The Information School
 University of Washington  
 Autumn 2019
 
-### I. Introduction
+#### I. Introduction
 - Problem Situation.  
 </Describe the general problem situation - Who are the stakeholders? What is the setting of the
 problem? What values and tensions are in  play? What policy and ethic elements may exist>
@@ -22,11 +22,11 @@ problem? What values and tensions are in  play? What policy and ethic elements m
 - How it will be addressed?
 
 </60-100 words each>
-### II. Research Questions
+#### II. Research Questions
 1. What are the largest contributors to carbon emissions in the US today?
 2. How can alternatives become more accessible and practical in the future to reduce emissions?
 
-### III. Possible Data Sets
+#### III. Possible Data Sets
 </Data set 1>  
 </Data set 2>  
 </Include name, short description (30-60 words), link, and number of observations and number of
@@ -34,7 +34,7 @@ attributes>
 
 ---
 
-### IV. Information Visualizations
+#### IV. Information Visualizations
 ![CO2 emission by country by year](https://imgur.com/WWNplxX.png)
 *Figure 1*: One possible data visualization we could use is a graph showing the various types of 
 carbon emissions in the US and then filtering that data set down to focus on the emissions that come from 
@@ -47,17 +47,17 @@ more popular over time and how that will impact emissions.
 
 ---
 
-### V. Team Coordination
+#### V. Team Coordination
 - </Weekly times that everyone in the group project can get together for at least 2 hour>
 - </Individual goals and roles>
 - </A commitment on how you will communicate weekly>
 - </An commitment on how you will give each other feedback on working together and how you will
 address communication challenges or work breakdowns>
 
-### VI. Questions for Teaching Team
+#### VI. Questions for Teaching Team
 - </Question 1>
 - </Question 2>
 
-### VII. References
+#### VII. References
 [1]  
 [2]
