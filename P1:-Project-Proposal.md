@@ -26,8 +26,6 @@ problem? What values and tensions are in  play? What policy and ethic elements m
 1. What are the largest contributors to carbon emissions in the US today?
 2. How can alternatives become more accessible and practical in the future to reduce emissions?
 
----
-
 ##### III. Possible Data Sets
 </Data set 1>  
 </Data set 2>  
@@ -37,7 +35,7 @@ attributes>
 ---
 
 ##### IV. Information Visualizations
-![CO2 emmission by country by year](https://imgur.com/WWNplxX.png)
+![CO2 emission by country by year](https://imgur.com/WWNplxX.png)
 *Figure 1*: One possible data visualization we could use is a graph showing the various types of 
 carbon emissions in the US and then filtering that data set down to focus on the emissions that come from 
 vehicles, planes, etc so we can compare the types of contributors more closely.
