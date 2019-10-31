@@ -26,6 +26,7 @@ problem? What values and tensions are in  play? What policy and ethic elements m
 1. What are the largest contributors to carbon emissions in the US today?
 2. How can alternatives become more accessible and practical in the future to reduce emissions?
 
+---
 
 ##### III. Possible Data Sets
 </Data set 1>  
@@ -33,12 +34,20 @@ problem? What values and tensions are in  play? What policy and ethic elements m
 </Include name, short description (30-60 words), link, and number of observations and number of
 attributes>
 
+---
+
 ##### IV. Information Visualizations
 ![CO2 emmission by country by year](https://imgur.com/WWNplxX.png)
-*Figure 1*: One possible data visualization we could use is a graph showing the various types of carbon emissions in the US and then filtering that data set down to focus on the emissions that come from vehicles, planes, etc so we can compare the types of contributors more closely.
+> *Figure 1*: One possible data visualization we could use is a graph showing the various types of 
+> carbon emissions in the US and then filtering that data set down to focus on the emissions that come from 
+> vehicles, planes, etc so we can compare the types of contributors more closely.
 
 ![Electric car sales by year](https://imgur.com/YMMfJ07.png)
-*Figure 2*: Another option we could use to help address our problem might be a visualization of electric car sales by year so that we can analyze trend lines and understand whether or not electric vehicles will become more popular over time and how that will impact emissions.
+> *Figure 2*: Another option we could use to help address our problem might be a visualization of electric car
+> sales by year so that we can analyze trend lines and understand whether or not electric vehicles will become
+> more popular over time and how that will impact emissions.
+
+---
 
 ##### V. Team Coordination
 - </Weekly times that everyone in the group project can get together for at least 2 hour>
