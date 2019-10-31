@@ -40,9 +40,6 @@ attributes>
 ![Electric car sales by year](https://imgur.com/YMMfJ07.png)
 *Figure 2*: Another option we could use to help address our problem might be a visualization of electric car sales by year so that we can analyze trend lines and understand whether or not electric vehicles will become more popular over time and how that will impact emissions.
 
-</Two possible information visualizations that might help you address the problem. In two captions,
-describe how they work (30-100 words)>
-
 ##### V. Team Coordination
 - </Weekly times that everyone in the group project can get together for at least 2 hour>
 - </Individual goals and roles>
