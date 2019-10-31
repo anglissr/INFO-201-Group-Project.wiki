@@ -34,10 +34,10 @@ problem? What values and tensions are in  play? What policy and ethic elements m
 attributes>
 
 ##### IV. Information Visualizations
-![CO2 emmission by country by year](https://imgur.com/WWNplxX)
+![CO2 emmission by country by year](https://imgur.com/WWNplxX.png)
 *Figure 1*: One possible data visualization we could use is a graph showing the various types of carbon emissions in the US and then filtering that data set down to focus on the emissions that come from vehicles, planes, etc so we can compare the types of contributors more closely.
 
-![Electric car sales by year](https://imgur.com/YMMfJ07)
+![Electric car sales by year](https://imgur.com/YMMfJ07.png)
 *Figure 2*: Another option we could use to help address our problem might be a visualization of electric car sales by year so that we can analyze trend lines and understand whether or not electric vehicles will become more popular over time and how that will impact emissions.
 
 </Two possible information visualizations that might help you address the problem. In two captions,
