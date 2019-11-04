@@ -52,8 +52,8 @@ more popular over time and how that will impact emissions.
     - Goals: Finishing the assignments on time, Getting good grades
     - Roles: 
   - Jareese Espinosa:
-    - Goals:
-    - Roles: 
+    - Goals: Finishing work in a timely manner as to not hinder the rest of the team while also improving on the skills taught in class in a more authentic setting.
+    - Roles: Organizing, coding, brainstorming, problem solving, etc.
   - Ryan Angliss:
     - Goals: Helping others with challenging coding
     - Roles: 
