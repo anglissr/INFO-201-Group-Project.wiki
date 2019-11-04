@@ -1,7 +1,7 @@
 # INFO 201 Group Project Proposal
 
 ### The Effect and Viability of Electric Vehicles in the US
-Project: </Code Name>
+Project: Viable Vehicles
 - Davis Kurniawan
 - Jareese Espinosa
 - Ryan Angliss
