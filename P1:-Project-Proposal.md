@@ -58,8 +58,8 @@ more popular over time and how that will impact emissions.
     - Goals: Helping others with challenging coding
     - Roles: 
   - Spencer Boat:
-    - Goals:
-    - Roles: 
+    - Goals: Learn to apply the skills I learned in class in a quasi-real-world scenario, never leave my group hanging
+    - Roles: coding, ideas, problem solving, team management
   - Zhiyuan Kerwin Jiao:
     - Goals: Getting more practical experience in the data processing, Developing interpersonal skills
     - Roles: 
