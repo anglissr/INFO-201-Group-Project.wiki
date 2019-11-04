@@ -1,7 +1,7 @@
 # INFO 201 Group Project Proposal
 
 ### The Effect and Viability of Electric Vehicles in the US
-Project: </Code Name>
+Project: Code: Green
 - Davis Kurniawan
 - Jareese Espinosa
 - Ryan Angliss
@@ -62,7 +62,7 @@ more popular over time and how that will impact emissions.
     - Roles: coding, ideas, problem solving, team management
   - Zhiyuan Kerwin Jiao:
     - Goals: Getting more practical experience in the data processing, Developing interpersonal skills
-    - Roles: 
+    - Roles: collecting relative data, managing and processing the data
 - Communicate through Messenger
 - We will work to give each other constructive feedback when we see errors in our code and communicate those errors and ways to fix them.  
 
