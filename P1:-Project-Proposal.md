@@ -50,7 +50,7 @@ more popular over time and how that will impact emissions.
 - Individual Roles and Goals:
   - Davis Kurniawan:
     - Goals: Finishing the assignments on time, Getting good grades
-    - Roles: 
+    - Roles: Updating, organizing, problem solving, coding
   - Jareese Espinosa:
     - Goals: Finishing work in a timely manner as to not hinder the rest of the team while also improving on the skills taught in class in a more authentic setting.
     - Roles: Organizing, coding, brainstorming, problem solving, etc.
