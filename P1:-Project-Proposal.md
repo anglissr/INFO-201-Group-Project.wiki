@@ -1,7 +1,7 @@
 # INFO 201 Group Project Proposal
 
 ### The Effect and Viability of Electric Vehicles in the US
-Project: Code: Green
+Project: **Code: Green**
 - Davis Kurniawan
 - Jareese Espinosa
 - Ryan Angliss
@@ -48,19 +48,19 @@ more popular over time and how that will impact emissions.
 ### V. Team Coordination
 - Weekly Meeting Time: Wednesday nights
 - Individual Roles and Goals:
-  - Davis Kurniawan:
+  - **Davis Kurniawan:**
     - Goals: Finishing the assignments on time, Getting good grades
     - Roles: Updating, organizing, problem solving, coding
-  - Jareese Espinosa:
+  - **Jareese Espinosa:**
     - Goals: Finishing work in a timely manner as to not hinder the rest of the team while also improving on the skills taught in class in a more authentic setting.
     - Roles: Organizing, coding, brainstorming, problem solving, etc.
-  - Ryan Angliss:
+  - **Ryan Angliss:**
     - Goals: Helping others with challenging coding
     - Roles: 
-  - Spencer Boat:
+  - **Spencer Boat:**
     - Goals: Learn to apply the skills I learned in class in a quasi-real-world scenario, never leave my group hanging
     - Roles: coding, ideas, problem solving, team management
-  - Zhiyuan Kerwin Jiao:
+  - **Zhiyuan Kerwin Jiao:**
     - Goals: Getting more practical experience in the data processing, Developing interpersonal skills
     - Roles: collecting relative data, managing and processing the data
 - Communicate through Messenger
