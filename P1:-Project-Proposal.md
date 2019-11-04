@@ -56,7 +56,7 @@ more popular over time and how that will impact emissions.
     - Roles: Organizing, coding, brainstorming, problem solving, etc.
   - **Ryan Angliss:**
     - Goals: Helping others with challenging coding
-    - Roles: 
+    - Roles: Hosting the GitHub repository/wiki, coding, data analysis
   - **Spencer Boat:**
     - Goals: Learn to apply the skills I learned in class in a quasi-real-world scenario, never leave my group hanging
     - Roles: coding, ideas, problem solving, team management
