@@ -51,6 +51,9 @@ We found that there was a lot of data about this specific topic, which ended up 
 
 ### Appendix 2: Reflections
 
+**Davis Kurniawan**
+From this project, I learned that RStudio is a powerful programming language for manipulating and visualizing data. With little knowledge of the language, people can produce a professional-like report about different kinds of important issues. I found it satisfying to be able to process raw data into something that is useful. What I found frustrating about the project is creating the web application in shiny because of the structure of the HTML that is hard to read compared to the regular HTML structure. What I would do differently in the future is to invest more time in creating a more detailed report. I feel like creating a detailed report requires a great amount of time which I am lacking personally. The project allows me to explore many areas and perspectives, and it shows the importance of roles and teamwork in a group project. Not only did a group project can help you tackle a complex problem, but it also blends complementary strength which is important in understanding your individual strength.
+
 **Ryan Angliss**
 Creating this project has been helpful, not only in the world of data science, but also in terms of teamwork and collaboration. I was able to use powerful pieces of code to transform data sets in order to analyze them more effectively, and learned how to share that code online using shiny. I also was introduced to git, and collaboration through coding, which ended up being a little frustrating at times. I think the most satisfying aspect of this project was creating the UI to display the project, and showing off our coding work in a clean and presentable way. This project has definitely helped me become a better thinker and coder, and it has put me in a position to start other projects of a similar nature.
 
