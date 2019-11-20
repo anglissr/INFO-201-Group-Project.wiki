@@ -59,3 +59,6 @@ In this project, learned how to collect data online, rearrange and clean the dat
 
 
 ### Appendix 3: Use of Envisioning Cards
+We found that a lot of the envisioning cards related to our particular topic. When thinking about our direct stakeholders, we would have to consider people with vehicle in the US who may be directly impacted by a choice of whether to buy an electric vehicle or not. An indirect stakeholder then might be car manufactures of both gas and electric vehicle, who may see an impact in sales without actually interacting with our data.
+
+Another interesting envisioning card deals with looking into the future and how our data might be impacted. Theoretically,  if the entire country shifted to only using electric vehicles, our data would be entirely obsolete.
