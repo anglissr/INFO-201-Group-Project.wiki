@@ -46,6 +46,7 @@ By the end of this project, we hope to have a better understanding about the imp
 We found that there was a lot of data about this specific topic, which ended up being a strength of the project. A specific weakness of the project is the fact that many of the data sets about this topic are immense, and take a significant amount of sub setting to be useful for the scope of this project.
 
 ### References
+[1] Per Country CO2 Emissions from fossil-fuels annually from 1751 till 2014 (n.d.). Retrieved from https://datahub.io/core/co2-fossil-by-nation#data  
 
 ### Appendix 1: Data Dictionary
 
