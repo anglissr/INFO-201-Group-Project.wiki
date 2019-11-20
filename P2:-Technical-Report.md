@@ -25,9 +25,19 @@ Autumn 2019
 
 ### III. The Data Sets
 
+The data set on country CO2 emissions from fossil-fuels since 1751 till 2014 was created by the Carbon Dioxide Information Analysis Center (CDIAC) whose goal in creating this data set (along with other similar data sets) is to improve general understanding about CO2 related topics that influence global change. Our team obtained this data set through the datahub.io page “CO2 Emissions from Fossil Fuels since 1751, By Nation” by Boden, T.A., G. Marland, and R.J. Andres. In the data set an observation entails a specific country in a specific year (ex: Canada 1856) with variables of total carbon emissions, CO2 emission from solid, liquid, and gas fuel consumption, CO2 emissions from cement production, CO2 emissions from gas flaring, per capita carbon emissions, and CO2 emissions from bunker fuels. The data set originally contains 17,232 entries with 10 columns, however since this dataset contains countries outside of the US we took a subset of the original to contain only the United States of America which narrowed the set down to 215 entries with the same columns. 
+
 ### IV. Information Visualizations
 
 ### V. Technical Description of Shiny App
+
+Our shiny application uses data sets that are loaded in csv format. All of our data sets can be found in `data/`. We will be using dplyr for data wrangling and taking subsets of the data sets for more focused analysis.
+
+The major libraries we will be using are:
+- `shiny` as the back end for the web app
+- `plotly` to build interactive charts
+- `ggplot2` as the primary way to create plots
+- `dplyr` for data wrangling
 
 ### VI. Conclusion
 
