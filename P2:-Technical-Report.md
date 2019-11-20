@@ -41,6 +41,10 @@ The major libraries we will be using are:
 
 ### VI. Conclusion
 
+By the end of this project, we hope to have a better understanding about the impacts of electric vehicles on global emission. Looking into the future, it is clear that people will be moving to more sustainable approaches to energy, and electric vehicles may play and important role in that transition. Though we focused on a small factor in global greenhouse emissions, the conclusions we made can be expanded to relate to other topics in the study of environmental impacts. 
+
+We found that there was a lot of data about this specific topic, which ended up being a strength of the project. A specific weakness of the project is the fact that many of the data sets about this topic are immense, and take a significant amount of sub setting to be useful for the scope of this project.
+
 ### Acknowledgements
 
 ### References
