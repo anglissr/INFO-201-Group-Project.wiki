@@ -51,4 +51,11 @@ We found that there was a lot of data about this specific topic, which ended up 
 
 ### Appendix 2: Reflections
 
+**Ryan Angliss**
+Creating this project has been helpful, not only in the world of data science, but also in terms of teamwork and collaboration. I was able to use powerful pieces of code to transform data sets in order to analyze them more effectively, and learned how to share that code online using shiny. I also was introduced to git, and collaboration through coding, which ended up being a little frustrating at times. I think the most satisfying aspect of this project was creating the UI to display the project, and showing off our coding work in a clean and presentable way. This project has definitely helped me become a better thinker and coder, and it has put me in a position to start other projects of a similar nature.
+
+**Zhiyuan Kerwin Jiao**
+In this project, learned how to collect data online, rearrange and clean the data. Then, display the interactive visualization of the data and our findings online. During this process, I understand the importance of teamwork. It is way easier to divide the work and let everyone do the part they are good at. No one can just do it all on his own. I found it quite satisfying that every member in our team is really friendly and helpful. Whenever one member got a question or issue, the others will always willing to help kindly. The only thing that is frustrating that happened during project two is that we kind of start a little late. Fortunately, we still get to finish it on time. Maybe in the future, we will start the assignment early. This project gets me think more about the influence of the data on our daily life. 
+
+
 ### Appendix 3: Use of Envisioning Cards
