@@ -29,6 +29,8 @@ The data set on country CO2 emissions from fossil-fuels since 1751 till 2014 was
 
 ### IV. Information Visualizations
 
+![CO2 emission by country by year](https://i.imgur.com/SUk2BQS.png)
+
 ### V. Technical Description of Shiny App
 
 Our shiny application uses data sets that are loaded in csv format. All of our data sets can be found in `data/`. We will be using dplyr for data wrangling and taking subsets of the data sets for more focused analysis.
