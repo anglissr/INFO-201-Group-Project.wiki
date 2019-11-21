@@ -52,6 +52,14 @@ We found that there was a lot of data about this specific topic, which ended up 
 [1] Per Country CO2 Emissions from fossil-fuels annually from 1751 till 2014 (n.d.). Retrieved from https://datahub.io/core/co2-fossil-by-nation#data  
 
 ### Appendix 1: Data Dictionary
+| Name        | Description                        | Data Type   | Measurement Type |
+| ----------- | ---------------------------------- | ----------- | ---------------- |
+| Year        | The year data is collected         | Numeric     | Interval    |
+| Country     | The nation where data is collected | Character   | Nominal     |
+| Total       | Total carbon emissions from fossil fuel consumption and cement production | Numeric | Ratio |
+| Solid Fuel | Carbon emissions from solid fuel consumption | Numeric | Ratio |
+| Liquid Fuel | Carbon emissions from liquid fuel consumption | Numeric | Ratio |
+| Gas Fuel | Carbon emissions from gas fuel consumption | Numeric | Ratio |
 
 ### Appendix 2: Reflections
 
