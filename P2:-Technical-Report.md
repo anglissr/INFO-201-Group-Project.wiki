@@ -30,7 +30,7 @@ The data set on country CO2 emissions from fossil-fuels since 1751 till 2014 was
 ### IV. Information Visualizations
 
 ![CO2 emission by country by year](https://i.imgur.com/SUk2BQS.png)
-The bar plot fits the best here because measuring a large change over time is best represented in bar graphs. The comparison between variables is very easy to see.
+The data set was visualized using a bar chart graph in which carbon emissions were displayed over a time series. The time series can vary at user discretion and the carbon emissions totals can be manually filtered based on fuel type. This approach was taken due to the unique conditions of our data set, showing CO2 emissions from 1751 to recent times (2014). After filtering our set down to just US country statistics, the data set was now organized around the year which allowed us to display the largest contributors to carbon emissions in the US on a year by year basis from 1751 to 2014. Allowing the user to compare the largest contributors to CO2 emissions today to a year of their choice such as 1945 at the end of World War II. This data visualization as a result not only helps to address and clearly see our query in question 1 (the largest contributor to CO2 emissions in the US) but expands on that idea as comparisons across years, decades, and even centuries can be made in regards to CO2 emissions. The bar plot fits the best here because measuring a large change over time is best represented in bar graphs. The comparison between variables is very easy to see.
 
 ### V. Technical Description of Shiny App
 
